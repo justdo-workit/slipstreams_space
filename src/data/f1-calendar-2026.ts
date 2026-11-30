@@ -1,6 +1,7 @@
 // F1 2026 Race Calendar (Unofficial)
 // Data source: https://www.formula1.com/en/racing/2026.html
-// Last update on 23-11-26 , for Qatar GP update 1.1
+// Last update on 1-12-26 , for Abu dhabi GP , The last dance
+
 
 export interface RaceSession {
   name: string;
