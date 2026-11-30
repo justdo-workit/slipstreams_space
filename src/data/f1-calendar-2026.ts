@@ -753,7 +753,7 @@ export const f1Calendar2026: GrandPrix[] = [
     circuit: 'Lusail International Circuit',
     dateRange: '27 - 29 NOV',
     weekendStart: '2026-11-27T00:00:00+03:00',
-    weekendEnd: '2026-11-30T23:59:59+03:00',
+    weekendEnd: '2026-11-29T23:59:59+03:00',
     sessions: {
       fp1: { name: 'Practice 1', date: '2026-11-27', time: '16:30', status: 'completed' },
       fp2: { name: 'Practice 2', date: '2026-11-27', time: '20:00', status: 'completed' },
@@ -808,6 +808,7 @@ export const f1Calendar2026: GrandPrix[] = [
 export function getCurrentRaceWeekend(): GrandPrix | null {
   const now = new Date();
   return f1Calendar2026.find(race => {
+    if (race.status === 'completed' || race.cancelled) return false;
     const start = new Date(race.weekendStart);
     const end = new Date(race.weekendEnd);
     return now >= start && now <= end;
@@ -816,13 +817,17 @@ export function getCurrentRaceWeekend(): GrandPrix | null {
 
 export function getNextRace(): GrandPrix | null {
   const now = new Date();
-  return f1Calendar2026.find(race => new Date(race.weekendStart) > now) || null;
+  return f1Calendar2026.find(race =>
+    !race.cancelled &&
+    race.status !== 'completed' &&
+    new Date(race.weekendStart) > now
+  ) || null;
 }
 
 export function getUpcomingRaces(count: number = 3): GrandPrix[] {
   const now = new Date();
   return f1Calendar2026
-    .filter(race => new Date(race.weekendStart) > now)
+    .filter(race => !race.cancelled && race.status !== 'completed' && new Date(race.weekendStart) > now)
     .slice(0, count);
 }
 
