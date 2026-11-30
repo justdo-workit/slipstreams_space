@@ -1,6 +1,6 @@
 // F1 2026 Race Calendar (Unofficial)
 // Data source: https://www.formula1.com/en/racing/2026.html
-// Last update on 1-12-26 , for Abu dhabi GP , The last dance. 
+// Last update on 1-12-26 , for Abu dhabi GP , The last dance — Round 25, Final Race of the 2026 Season.
 
 
 export interface RaceSession {
@@ -80,7 +80,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'AU',
     timezone: 'Australia/Melbourne',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 2,
@@ -110,7 +110,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'CN',
     timezone: 'Asia/Shanghai',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 3,
@@ -140,7 +140,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'JP',
     timezone: 'Asia/Tokyo',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 4,
@@ -261,7 +261,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'CA',
     timezone: 'America/Toronto',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 8,
@@ -291,7 +291,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'MC',
     timezone: 'Europe/Monaco',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 9,
@@ -306,11 +306,11 @@ export const f1Calendar2026: GrandPrix[] = [
     weekendStart: '2026-06-12T00:00:00+02:00',
     weekendEnd: '2026-06-14T23:59:59+02:00',
     sessions: {
-      fp1: { name: 'Practice 1', date: '2026-06-12', time: '13:30', status: 'live' },
-      fp2: { name: 'Practice 2', date: '2026-06-12', time: '17:00' },
-      fp3: { name: 'Practice 3', date: '2026-06-13', time: '12:30' },
-      qualifying: { name: 'Qualifying', date: '2026-06-13', time: '16:00' },
-      race: { name: 'Race', date: '2026-06-14', time: '15:00' },
+      fp1: { name: 'Practice 1', date: '2026-06-12', time: '13:30', status: 'completed' },
+      fp2: { name: 'Practice 2', date: '2026-06-12', time: '17:00', status: 'completed' },
+      fp3: { name: 'Practice 3', date: '2026-06-13', time: '12:30', status: 'completed' },
+      qualifying: { name: 'Qualifying', date: '2026-06-13', time: '16:00', status: 'completed' },
+      race: { name: 'Race', date: '2026-06-14', time: '15:00', status: 'completed' },
     },
     facts: {
       circuitLength: '4.675',
@@ -321,7 +321,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'ES',
     timezone: 'Europe/Madrid',
-    status: 'live',
+    status: 'completed',
   },
   {
     round: 10,
@@ -351,7 +351,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'AT',
     timezone: 'Europe/Vienna',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 11,
@@ -381,7 +381,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'GB',
     timezone: 'Europe/London',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 12,
@@ -411,7 +411,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'BE',
     timezone: 'Europe/Brussels',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 13,
@@ -441,7 +441,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'HU',
     timezone: 'Europe/Budapest',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 14,
@@ -471,7 +471,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'NL',
     timezone: 'Europe/Amsterdam',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 15,
@@ -501,7 +501,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'IT',
     timezone: 'Europe/Rome',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 16,
@@ -530,7 +530,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'ES',
     timezone: 'Europe/Madrid',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 17,
@@ -560,7 +560,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'AZ',
     timezone: 'Asia/Baku',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 18,
@@ -579,7 +579,7 @@ export const f1Calendar2026: GrandPrix[] = [
       fp2: { name: 'Practice 2', date: '2026-10-02', time: '13:30', status: 'completed' },
       fp3: { name: 'Practice 3', date: '2026-10-03', time: '10:00', status: 'completed' },
       qualifying: { name: 'Qualifying', date: '2026-10-03', time: '13:30', status: 'completed' },
-      race: { name: 'Race', date: '2026-10-04', time: '12:30', status: 'upcoming' },
+      race: { name: 'Race', date: '2026-10-04', time: '12:30', status: 'completed' },
     },
     facts: {
       circuitLength: '5.543',
@@ -590,7 +590,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'MY',
     timezone: 'Asia/Kuala_Lumpur',
-    status: 'live',
+    status: 'completed',
   },
   {
     round: 19,
@@ -620,7 +620,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'SG',
     timezone: 'Asia/Singapore',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 20,
@@ -650,7 +650,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'US',
     timezone: 'America/Chicago',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 21,
@@ -680,7 +680,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'MX',
     timezone: 'America/Mexico_City',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 22,
@@ -710,7 +710,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'BR',
     timezone: 'America/Sao_Paulo',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 23,
@@ -740,7 +740,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'US',
     timezone: 'America/Los_Angeles',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 24,
@@ -755,11 +755,11 @@ export const f1Calendar2026: GrandPrix[] = [
     weekendStart: '2026-11-27T00:00:00+03:00',
     weekendEnd: '2026-11-30T23:59:59+03:00',
     sessions: {
-      fp1: { name: 'Practice 1', date: '2026-11-27', time: '16:30' },
-      fp2: { name: 'Practice 2', date: '2026-11-27', time: '20:00' },
-      fp3: { name: 'Practice 3', date: '2026-11-28', time: '17:30' },
-      qualifying: { name: 'Qualifying', date: '2026-11-28', time: '21:00' },
-      race: { name: 'Race', date: '2026-11-29', time: '19:00' },
+      fp1: { name: 'Practice 1', date: '2026-11-27', time: '16:30', status: 'completed' },
+      fp2: { name: 'Practice 2', date: '2026-11-27', time: '20:00', status: 'completed' },
+      fp3: { name: 'Practice 3', date: '2026-11-28', time: '17:30', status: 'completed' },
+      qualifying: { name: 'Qualifying', date: '2026-11-28', time: '21:00', status: 'completed' },
+      race: { name: 'Race', date: '2026-11-29', time: '19:00', status: 'completed' },
     },
     facts: {
       circuitLength: '5.419',
@@ -770,7 +770,7 @@ export const f1Calendar2026: GrandPrix[] = [
     },
     countryCode: 'QA',
     timezone: 'Asia/Qatar',
-    status: 'upcoming',
+    status: 'completed',
   },
   {
     round: 25,
